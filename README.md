@@ -1,18 +1,24 @@
-# Gestion des tâches
+# Gestion des tï¿½ches
 
 ## Description
-Application web permettant de gérer une liste de tâches. L'utilisateur peut ajouter une tâche, la marquer comme terminée et consulter le nombre de tâches restantes.
+Application web permettant de gï¿½rer une liste de tï¿½ches. L'utilisateur peut ajouter une tï¿½che, la marquer comme terminï¿½e et consulter le nombre de tï¿½ches restantes.
 
 ## Technologies
 - HTML
 - CSS
 - JavaScript
 
-## Répartition du travail
+## Rï¿½partition du travail
 
 | Membre | Mission | Fichier |
 |---|---|---|
 | M1 | Structure HTML | index.html |
 | M2 | Mise en forme CSS | style.css |
-| M3 | Fonctionnalités JavaScript | script.js |
-| M4 | Intégration et documentation | README.md |
+| M3 | Fonctionnalitï¿½s JavaScript | script.js |
+| M4 | Intï¿½gration et documentation | README.md |
+
+## Docker
+
+Construire et dÃ©marrer :
+```bash
+docker compose up -d --build
